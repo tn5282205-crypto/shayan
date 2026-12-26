@@ -12,7 +12,7 @@ import {
   restoreDirectChatForUser,
   shouldSeedStarterChat,
   userCanAccessChat,
-} from './src/lib/chatActions';
+} from './src/lib/chatActions.ts';
 
 interface UserRecord {
   id: string;
